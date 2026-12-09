@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/tartanwebdesign.net.ico",
     "slug": "tartan-web-design",
     "status": "down",
-    "uptime": "66.34%",
+    "uptime": "66.31%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 641,
+      "2026-12-09": 654,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -379,8 +380,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   },
   {
@@ -395,9 +395,9 @@
     "uptimeMonth": "97.72%",
     "uptimeYear": "81.09%",
     "time": 567,
-    "timeDay": 267,
-    "timeWeek": 460,
-    "timeMonth": 380,
+    "timeDay": 445,
+    "timeWeek": 461,
+    "timeMonth": 385,
     "timeYear": 573,
     "dailyMinutesDown": {
       "2026-02-18": 50,
@@ -483,7 +483,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.reallyexcellentinternships.com.ico",
     "slug": "really-excellent",
     "status": "down",
-    "uptime": "53.86%",
+    "uptime": "53.83%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -494,7 +494,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 641,
+      "2026-12-09": 655,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -857,8 +858,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   },
   {
@@ -867,7 +867,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.recyclesv.com.ico",
     "slug": "recycle-sv",
     "status": "down",
-    "uptime": "38.06%",
+    "uptime": "38.04%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -878,7 +878,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 641,
+      "2026-12-09": 655,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -1241,8 +1242,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   },
   {
@@ -1255,14 +1255,13 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.51%",
-    "uptimeYear": "89.87%",
+    "uptimeYear": "89.93%",
     "time": 661,
-    "timeDay": 388,
+    "timeDay": 202,
     "timeWeek": 246,
-    "timeMonth": 255,
-    "timeYear": 597,
+    "timeMonth": 250,
+    "timeYear": 579,
     "dailyMinutesDown": {
-      "2025-12-09": 338,
       "2025-12-10": 681,
       "2025-12-11": 651,
       "2025-12-12": 433,
@@ -1331,7 +1330,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.tutornet.co.uk.ico",
     "slug": "tutornet",
     "status": "down",
-    "uptime": "52.19%",
+    "uptime": "52.16%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1342,7 +1341,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 641,
+      "2026-12-09": 655,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -1705,8 +1705,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   }
 ]
