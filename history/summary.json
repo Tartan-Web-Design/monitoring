@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/tartanwebdesign.net.ico",
     "slug": "tartan-web-design",
     "status": "down",
-    "uptime": "66.25%",
+    "uptime": "66.22%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 882,
+      "2026-12-12": 871,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -379,8 +380,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2025-12-13": 1440,
-      "2025-12-12": 1440
+      "2025-12-13": 1440
     }
   },
   {
@@ -390,15 +390,15 @@
     "slug": "edge-adventures",
     "status": "up",
     "uptime": "96.60%",
-    "uptimeDay": "93.95%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "99.14%",
     "uptimeMonth": "97.52%",
     "uptimeYear": "81.07%",
-    "time": 565,
-    "timeDay": 294,
-    "timeWeek": 423,
-    "timeMonth": 382,
-    "timeYear": 568,
+    "time": 564,
+    "timeDay": 258,
+    "timeWeek": 388,
+    "timeMonth": 379,
+    "timeYear": 566,
     "dailyMinutesDown": {
       "2026-02-18": 50,
       "2026-03-01": 82,
@@ -484,7 +484,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.reallyexcellentinternships.com.ico",
     "slug": "really-excellent",
     "status": "down",
-    "uptime": "53.78%",
+    "uptime": "53.76%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -495,7 +495,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 883,
+      "2026-12-12": 871,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -858,8 +859,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2025-12-13": 1440,
-      "2025-12-12": 1440
+      "2025-12-13": 1440
     }
   },
   {
@@ -868,7 +868,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.recyclesv.com.ico",
     "slug": "recycle-sv",
     "status": "down",
-    "uptime": "38.00%",
+    "uptime": "37.99%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -879,7 +879,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 883,
+      "2026-12-12": 871,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -1242,8 +1243,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2025-12-13": 1440,
-      "2025-12-12": 1440
+      "2025-12-13": 1440
     }
   },
   {
@@ -1252,18 +1252,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.primalbushcraftsurvival.com.ico",
     "slug": "primal-bushcraft",
     "status": "up",
-    "uptime": "98.27%",
+    "uptime": "98.28%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.51%",
-    "uptimeYear": "90.17%",
+    "uptimeYear": "90.28%",
     "time": 615,
-    "timeDay": 230,
-    "timeWeek": 232,
-    "timeMonth": 244,
-    "timeYear": 533,
+    "timeDay": 363,
+    "timeWeek": 251,
+    "timeMonth": 246,
+    "timeYear": 501,
     "dailyMinutesDown": {
-      "2025-12-12": 433,
       "2025-12-13": 205,
       "2026-01-02": 16,
       "2026-01-10": 18,
@@ -1329,7 +1328,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.tutornet.co.uk.ico",
     "slug": "tutornet",
     "status": "down",
-    "uptime": "52.11%",
+    "uptime": "52.09%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1340,7 +1339,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 883,
+      "2026-12-12": 871,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -1703,8 +1703,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2025-12-13": 1440,
-      "2025-12-12": 1440
+      "2025-12-13": 1440
     }
   }
 ]
