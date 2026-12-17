@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 944,
+      "2026-12-17": 1201,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -388,17 +388,17 @@
     "url": "https://www.edgeadventures.uk",
     "icon": "https://icons.duckduckgo.com/ip3/www.edgeadventures.uk.ico",
     "slug": "edge-adventures",
-    "status": "down",
+    "status": "up",
     "uptime": "96.58%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "91.40%",
-    "uptimeMonth": "95.74%",
-    "uptimeYear": "80.93%",
+    "uptimeDay": "82.11%",
+    "uptimeWeek": "88.86%",
+    "uptimeMonth": "95.15%",
+    "uptimeYear": "80.88%",
     "time": 560,
-    "timeDay": 353,
-    "timeWeek": 339,
-    "timeMonth": 384,
-    "timeYear": 563,
+    "timeDay": 388,
+    "timeWeek": 349,
+    "timeMonth": 386,
+    "timeYear": 562,
     "dailyMinutesDown": {
       "2026-02-18": 50,
       "2026-03-01": 82,
@@ -478,7 +478,7 @@
       "2026-12-11": 87,
       "2026-12-13": 473,
       "2026-12-12": 305,
-      "2026-12-17": 1
+      "2026-12-17": 258
     }
   },
   {
@@ -498,7 +498,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 944,
+      "2026-12-17": 1201,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -882,7 +882,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 944,
+      "2026-12-17": 1202,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -1341,7 +1341,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 944,
+      "2026-12-17": 1202,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
