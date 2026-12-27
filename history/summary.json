@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/tartanwebdesign.net.ico",
     "slug": "tartan-web-design",
     "status": "down",
-    "uptime": "65.77%",
+    "uptime": "65.76%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 530,
+      "2026-12-27": 941,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -388,16 +388,16 @@
     "url": "https://www.edgeadventures.uk",
     "icon": "https://icons.duckduckgo.com/ip3/www.edgeadventures.uk.ico",
     "slug": "edge-adventures",
-    "status": "down",
-    "uptime": "96.55%",
-    "uptimeDay": "84.64%",
-    "uptimeWeek": "89.50%",
-    "uptimeMonth": "92.72%",
-    "uptimeYear": "80.61%",
+    "status": "up",
+    "uptime": "96.53%",
+    "uptimeDay": "56.14%",
+    "uptimeWeek": "85.43%",
+    "uptimeMonth": "91.78%",
+    "uptimeYear": "80.53%",
     "time": 559,
-    "timeDay": 399,
-    "timeWeek": 494,
-    "timeMonth": 430,
+    "timeDay": 428,
+    "timeWeek": 496,
+    "timeMonth": 432,
     "timeYear": 557,
     "dailyMinutesDown": {
       "2026-02-18": 50,
@@ -482,7 +482,7 @@
       "2026-12-19": 363,
       "2026-12-25": 837,
       "2026-12-26": 220,
-      "2026-12-27": 1
+      "2026-12-27": 412
     }
   },
   {
@@ -502,7 +502,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 530,
+      "2026-12-27": 941,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -886,7 +886,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 530,
+      "2026-12-27": 941,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -1345,7 +1345,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 530,
+      "2026-12-27": 941,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
