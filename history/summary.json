@@ -5,10 +5,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/tartanwebdesign.net.ico",
     "slug": "tartan-web-design",
     "status": "down",
-    "uptime": "65.68%",
+    "uptime": "65.65%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 0,
     "timeDay": 0,
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 353,
+      "2026-12-31": 355,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -379,8 +380,7 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2025-12-31": 1440
+      "2026-01-01": 1440
     }
   },
   {
@@ -392,13 +392,13 @@
     "uptime": "96.54%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "85.43%",
-    "uptimeMonth": "92.06%",
+    "uptimeMonth": "92.07%",
     "uptimeYear": "80.53%",
     "time": 558,
-    "timeDay": 558,
-    "timeWeek": 479,
-    "timeMonth": 444,
-    "timeYear": 558,
+    "timeDay": 492,
+    "timeWeek": 471,
+    "timeMonth": 445,
+    "timeYear": 557,
     "dailyMinutesDown": {
       "2026-02-18": 50,
       "2026-03-01": 82,
@@ -491,10 +491,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.reallyexcellentinternships.com.ico",
     "slug": "really-excellent",
     "status": "down",
-    "uptime": "53.32%",
+    "uptime": "53.30%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 0,
     "timeDay": 0,
@@ -502,7 +502,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 354,
+      "2026-12-31": 355,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -865,8 +866,7 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2025-12-31": 1440
+      "2026-01-01": 1440
     }
   },
   {
@@ -875,10 +875,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.recyclesv.com.ico",
     "slug": "recycle-sv",
     "status": "down",
-    "uptime": "37.68%",
+    "uptime": "37.66%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 0,
     "timeDay": 0,
@@ -886,7 +886,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 354,
+      "2026-12-31": 355,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -1249,8 +1250,7 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2025-12-31": 1440
+      "2026-01-01": 1440
     }
   },
   {
@@ -1264,11 +1264,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "90.34%",
-    "time": 589,
-    "timeDay": 264,
-    "timeWeek": 308,
-    "timeMonth": 260,
-    "timeYear": 464,
+    "time": 587,
+    "timeDay": 298,
+    "timeWeek": 304,
+    "timeMonth": 261,
+    "timeYear": 463,
     "dailyMinutesDown": {
       "2026-01-02": 16,
       "2026-01-10": 18,
@@ -1334,10 +1334,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.tutornet.co.uk.ico",
     "slug": "tutornet",
     "status": "down",
-    "uptime": "51.67%",
+    "uptime": "51.64%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 0,
     "timeDay": 0,
@@ -1345,7 +1345,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 354,
+      "2026-12-31": 355,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -1708,8 +1709,7 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2025-12-31": 1440
+      "2026-01-01": 1440
     }
   }
 ]
