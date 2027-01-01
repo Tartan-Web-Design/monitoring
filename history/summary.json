@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 239,
+      "2027-01-01": 381,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -390,10 +390,10 @@
     "slug": "edge-adventures",
     "status": "down",
     "uptime": "96.54%",
-    "uptimeDay": "99.91%",
+    "uptimeDay": "90.07%",
     "uptimeWeek": "86.10%",
-    "uptimeMonth": "93.25%",
-    "uptimeYear": "80.53%",
+    "uptimeMonth": "92.93%",
+    "uptimeYear": "80.50%",
     "time": 557,
     "timeDay": 360,
     "timeWeek": 463,
@@ -483,7 +483,7 @@
       "2026-12-25": 837,
       "2026-12-26": 220,
       "2026-12-27": 412,
-      "2027-01-01": 1
+      "2027-01-01": 143
     }
   },
   {
@@ -492,7 +492,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.reallyexcellentinternships.com.ico",
     "slug": "really-excellent",
     "status": "down",
-    "uptime": "53.28%",
+    "uptime": "53.27%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -503,7 +503,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 240,
+      "2027-01-01": 381,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -887,7 +887,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 240,
+      "2027-01-01": 381,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -1346,7 +1346,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 240,
+      "2027-01-01": 381,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
